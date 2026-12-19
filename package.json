@@ -1,0 +1,30 @@
+{
+  "name": "tg-ai-mod",
+  "version": "1.0.0",
+  "description": "Telegram Web K в отдельном окне с ИИ-помощником, режимом призрака и своим оформлением",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "npx --yes electron-builder@26 --win portable"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2"
+  },
+  "build": {
+    "appId": "local.tg.ai.mod",
+    "productName": "TG AI Mod",
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib.js",
+      "ai.js",
+      "package.json",
+      "fonts/**",
+      "assets/**"
+    ],
+    "win": {
+      "target": "portable"
+    }
+  },
+  "private": true
+}

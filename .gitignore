@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+
+# личные данные: в репозиторий не попадают
+*.bin
+ai-config.json
+store-*.json
+custom.css
+.env*
